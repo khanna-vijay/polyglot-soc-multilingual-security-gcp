@@ -1,0 +1,20 @@
+{
+  "ru>en": {
+    "Бюллетень (синтетический): группа STEPPE LYNX атакует логистические компании.": "Bulletin (synthetic): the STEPPE LYNX group is targeting logistics companies.",
+    "Первичный доступ — фишинговые письма с вложением ({0}); вложение запускает PowerShell ({1}).": "Initial access is via phishing emails with an attachment ({0}); the attachment launches PowerShell ({1}).",
+    "Загрузчик QuillDrop скачивается с {0}.": "The QuillDrop loader is downloaded from {0}.",
+    "Серверы управления: {0}, {1} и {2}.": "Command and control servers: {0}, {1} and {2}.",
+    "SHA-256 образцов: {0} и {1}.": "Sample SHA-256 hashes: {0} and {1}.",
+    "Используется уязвимость {0} в шлюзе удалённого доступа.": "The actor exploits vulnerability {0} in the remote access gateway.",
+    "Рекомендуем заблокировать домен {0} и проверить узел {1}.": "We recommend blocking the domain {0} and checking host {1}."
+  },
+  "en>ar": {
+    "Bulletin (synthetic): the STEPPE LYNX group is targeting logistics companies.": "نشرة (اصطناعية): تستهدف مجموعة STEPPE LYNX شركات الخدمات اللوجستية.",
+    "Initial access is via phishing emails with an attachment ({0}); the attachment launches PowerShell ({1}).": "يتم الوصول الأولي عبر رسائل التصيد الاحتيالي مع مرفق ({0})؛ يشغّل المرفق PowerShell ({1}).",
+    "The QuillDrop loader is downloaded from {0}.": "يتم تنزيل أداة التحميل QuillDrop من {0}.",
+    "Command and control servers: {0}, {1} and {2}.": "خوادم القيادة والسيطرة: {0} و{1} و{2}.",
+    "Sample SHA-256 hashes: {0} and {1}.": "قيم SHA-256 للعينات: {0} و{1}.",
+    "The actor exploits vulnerability {0} in the remote access gateway.": "تستغل الجهة ثغرة أمنية {0} في بوابة الوصول عن بُعد.",
+    "We recommend blocking the domain {0} and checking host {1}.": "نوصي بحظر النطاق {0} وفحص المضيف {1}."
+  }
+}

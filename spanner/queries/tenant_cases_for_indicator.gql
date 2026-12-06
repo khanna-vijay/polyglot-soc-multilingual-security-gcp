@@ -1,0 +1,7 @@
+-- Cases in the session tenant where an indicator was seen (pg-match / console intel page).
+GRAPH ThreatGraph
+MATCH (x:Indicator)-[s:SEEN_IN_CASE]->(c:TenantCase)
+WHERE x.ValueNorm = @value_norm AND c.TenantId = @tenant_id
+RETURN c.CaseId AS case_id, c.Severity AS severity, c.Status AS status, s.SeenAt AS seen_at
+ORDER BY s.SeenAt DESC
+LIMIT 100;

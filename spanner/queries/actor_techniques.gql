@@ -1,0 +1,8 @@
+-- Techniques and malware attributed to an actor alias (agent tool `explain_technique` context).
+GRAPH ThreatGraph
+MATCH (a:ThreatActor)-[:USES_TECHNIQUE]->(t:Technique)
+WHERE @alias IN UNNEST(a.Aliases)
+OPTIONAL MATCH (a)-[:USES_MALWARE]->(m:Malware)
+RETURN t.TechniqueId AS technique, t.NameEn AS name_en, t.Tactic AS tactic, ARRAY_AGG(DISTINCT m.Family IGNORE NULLS) AS malware
+GROUP BY technique, name_en, tactic
+ORDER BY technique;

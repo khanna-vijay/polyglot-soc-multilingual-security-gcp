@@ -1,0 +1,42 @@
+[project]
+name = "polyglot-soc"
+version = "0.1.0"
+description = "Glossary-safe translation router, evaluation harness and threat-intel pivot for a multilingual SOC on Google Cloud (reference kit, synthetic data)"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "Apache-2.0"
+authors = [{ name = "Vijay Khanna" }]
+dependencies = [
+  "pyjwt[crypto]>=2.9",
+]
+
+[project.optional-dependencies]
+gcp = [
+  "google-cloud-translate>=3.18",
+  "google-genai>=1.30",
+]
+
+[project.scripts]
+polyglot = "polyglot.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["polyglot"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "RUF"]
+ignore = ["RUF001", "RUF002", "RUF003"]

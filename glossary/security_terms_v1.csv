@@ -1,0 +1,43 @@
+en,ar,ja,de,es,pt-BR,hi,description
+lateral movement,الحركة الجانبية,ラテラルムーブメント,laterale Bewegung,movimiento lateral,movimentação lateral,लेटरल मूवमेंट,ATT&CK tactic TA0008
+initial access,الوصول الأولي,初期アクセス,Erstzugriff,acceso inicial,acesso inicial,प्रारंभिक पहुँच,ATT&CK tactic TA0001
+privilege escalation,تصعيد الامتيازات,権限昇格,Rechteausweitung,escalada de privilegios,escalonamento de privilégios,विशेषाधिकार वृद्धि,ATT&CK tactic TA0004
+persistence,الاستمرارية,永続化,Persistenz,persistencia,persistência,स्थायित्व,ATT&CK tactic TA0003
+command and control,القيادة والسيطرة,コマンド&コントロール,Command-and-Control,comando y control,comando e controle,कमांड एंड कंट्रोल,ATT&CK tactic TA0011
+exfiltration,تسريب البيانات,データ窃取,Exfiltration,exfiltración,exfiltração,डेटा निष्कासन,ATT&CK tactic TA0010
+spearphishing attachment,مرفق تصيد موجّه,スピアフィッシング添付ファイル,Spearphishing-Anhang,adjunto de spearphishing,anexo de spearphishing,स्पीयरफ़िशिंग अटैचमेंट,T1566.001
+phishing,التصيد الاحتيالي,フィッシング,Phishing,phishing,phishing,फ़िशिंग,
+credential dumping,تفريغ بيانات الاعتماد,認証情報のダンプ,Credential Dumping,volcado de credenciales,despejo de credenciais,क्रेडेंशियल डंपिंग,
+password spraying,رش كلمات المرور,パスワードスプレー,Password Spraying,rociado de contraseñas,pulverização de senhas,पासवर्ड स्प्रेइंग,T1110.003
+brute force,القوة الغاشمة,総当たり攻撃,Brute-Force,fuerza bruta,força bruta,ब्रूट फ़ोर्स,T1110
+scheduled task,مهمة مجدولة,スケジュールされたタスク,geplante Aufgabe,tarea programada,tarefa agendada,शेड्यूल्ड टास्क,T1053.005
+web shell,صدفة ويب,Webシェル,Webshell,web shell,web shell,वेब शेल,T1505.003
+beaconing,الإرسال الدوري للإشارات,ビーコニング,Beaconing,beaconing,beaconing,,
+containment,الاحتواء,封じ込め,Eindämmung,contención,contenção,रोकथाम,
+remediation,المعالجة,修復,Behebung,remediación,remediação,निवारण,
+triage,الفرز,トリアージ,Triage,triaje,triagem,ट्राइएज,
+playbook,دليل الاستجابة,プレイブック,Playbook,playbook,playbook,प्लेबुक,
+incident,حادثة,インシデント,Vorfall,incidente,incidente,घटना,
+alert,تنبيه,アラート,Alarm,alerta,alerta,अलर्ट,
+false positive,إيجابية كاذبة,誤検知,Fehlalarm,falso positivo,falso positivo,फ़ॉल्स पॉज़िटिव,
+indicator of compromise,مؤشر الاختراق,侵害指標,Kompromittierungsindikator,indicador de compromiso,indicador de comprometimento,समझौता संकेतक,
+threat actor,جهة التهديد,脅威アクター,Bedrohungsakteur,actor de amenazas,agente de ameaça,ख़तरा अभिनेता,
+malware,برمجيات خبيثة,マルウェア,Schadsoftware,malware,malware,मैलवेयर,
+ransomware,برامج الفدية,ランサムウェア,Ransomware,ransomware,ransomware,रैंसमवेयर,
+vulnerability,ثغرة أمنية,脆弱性,Schwachstelle,vulnerabilidad,vulnerabilidade,भेद्यता,
+zero-day,ثغرة يوم الصفر,ゼロデイ,Zero-Day,día cero,dia zero,ज़ीरो-डे,
+endpoint,نقطة النهاية,エンドポイント,Endpunkt,endpoint,endpoint,एंडपॉइंट,
+service account,حساب الخدمة,サービスアカウント,Dienstkonto,cuenta de servicio,conta de serviço,सेवा खाता,
+suspicious login,تسجيل دخول مشبوه,不審なログイン,verdächtige Anmeldung,inicio de sesión sospechoso,login suspeito,संदिग्ध लॉगिन,UEBA
+impossible travel,السفر المستحيل,不可能な移動,unmögliche Reise,viaje imposible,viagem impossível,असंभव यात्रा,UEBA
+risk score,درجة المخاطر,リスクスコア,Risikowert,puntuación de riesgo,pontuação de risco,जोखिम स्कोर,UEBA
+user behavior analytics,تحليلات سلوك المستخدم,ユーザー行動分析,Analyse des Benutzerverhaltens,análisis del comportamiento de usuarios,análise de comportamento de usuários,उपयोगकर्ता व्यवहार विश्लेषण,UEBA
+security operations center,مركز العمليات الأمنية,セキュリティオペレーションセンター,Security Operations Center,centro de operaciones de seguridad,centro de operações de segurança,सुरक्षा संचालन केंद्र,
+Spanner,Spanner,Spanner,Spanner,Spanner,Spanner,Spanner,DNT product name
+Model Armor,Model Armor,Model Armor,Model Armor,Model Armor,Model Armor,Model Armor,DNT product name
+Cloud Run,Cloud Run,Cloud Run,Cloud Run,Cloud Run,Cloud Run,Cloud Run,DNT product name
+PowerShell,PowerShell,PowerShell,PowerShell,PowerShell,PowerShell,PowerShell,DNT tool name
+rundll32,rundll32,rundll32,rundll32,rundll32,rundll32,rundll32,DNT tool name
+src_ip,src_ip,src_ip,src_ip,src_ip,src_ip,src_ip,DNT log field
+dst_ip,dst_ip,dst_ip,dst_ip,dst_ip,dst_ip,dst_ip,DNT log field
+user_agent,user_agent,user_agent,user_agent,user_agent,user_agent,user_agent,DNT log field

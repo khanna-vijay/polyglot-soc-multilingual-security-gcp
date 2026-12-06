@@ -1,0 +1,11 @@
+-- Shared intel (not tenant data): which reports mention an indicator, in which language,
+-- and which actors they name. Quarantined items are excluded.
+GRAPH ThreatGraph
+MATCH (i:IntelItem)-[m:MENTIONS_IOC]->(x:Indicator)
+WHERE x.ValueNorm = @value_norm AND i.MaVerdict != 'MATCH_FOUND'
+OPTIONAL MATCH (i)-[:MENTIONS_ACTOR]->(a:ThreatActor)
+RETURN i.IntelId AS intel_id, i.SourceLang AS source_lang, i.IngestedAt AS ingested_at,
+       m.SpanStart AS span_start, m.SpanEnd AS span_end, ARRAY_AGG(a.ActorId IGNORE NULLS) AS actors
+GROUP BY intel_id, source_lang, ingested_at, span_start, span_end
+ORDER BY ingested_at DESC
+LIMIT 50;

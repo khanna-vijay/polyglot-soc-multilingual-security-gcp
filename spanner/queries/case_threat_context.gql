@@ -1,0 +1,10 @@
+-- Agent tool `case_threat_context` (design §9.1.2). Tenant-bound: @tenant_id comes from the
+-- session identity, never from the user or the model.
+GRAPH ThreatGraph
+MATCH p = (c:TenantCase)<-[:SEEN_IN_CASE]-(x:Indicator)<-[:MENTIONS_IOC]-(i:IntelItem)
+          -[:MENTIONS_ACTOR]->(a:ThreatActor)-[:USES_TECHNIQUE]->(t:Technique)
+WHERE c.TenantId = @tenant_id AND c.CaseId = @case_id
+  AND i.MaVerdict != 'MATCH_FOUND'
+RETURN a.ActorId AS actor, t.TechniqueId AS technique, i.SourceLang AS source_lang,
+       x.ValueNorm AS indicator, TO_JSON(p) AS path
+LIMIT 50;
